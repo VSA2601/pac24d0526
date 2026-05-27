@@ -1,0 +1,7 @@
+# Binary to Decimal Converter
+# Step 1: Ask the user for binary input
+binary_input = input("Enter your Binary: ")
+# Step 2: Convert binary string to decimal using int() with base 2
+decimal_output = int(binary_input, 2)
+# Step 3: Print the result
+print("Decimal :", decimal_output)
